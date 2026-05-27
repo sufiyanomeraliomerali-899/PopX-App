@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.welcomeAndBtns {
+  background-color: aliceblue;
+  height: 100vh;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px 5px;
+  font-size: 25px;
+}
+
+.welcomeAndBtns p {
+  color: gray;
+}
+
+.welcomeAndBtns button {
+  font-size: large;
+  font-weight: 400;
+  padding: 6px;
+  border-radius: 10px;
+}
+
+.register-btn {
+  background-color: blue;
+  color: white;
+}
+
+.login-btn {
+  background-color: lightskyblue;
+  color: black;
+}
+
+@media (max-width: 400px) {
+  .welcomeAndBtns {
+    font-size: 20px;
+  }
+}
